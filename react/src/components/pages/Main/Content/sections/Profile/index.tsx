@@ -1,4 +1,5 @@
-import myImage from '@/assets/images/seo.png'
+import seoImage1 from '@/assets/images/seo1.png'
+import seoImage2 from '@/assets/images/seo2.png'
 
 import './index.scss'
 
@@ -15,7 +16,7 @@ export default ({
           <div className="info-area">
             <img
               className="profile-image"
-              src={myImage}
+              src={seoImage2}
               alt="my-image"
               width={240}
               style={{
