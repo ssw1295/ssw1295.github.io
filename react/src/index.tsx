@@ -6,8 +6,6 @@ import Troll from './components/pages/Troll'
 import Entries from './components/pages/Entries'
 import Entry from './components/pages/Entry'
 
-import DaangnTrackerMain from './components/pages/DaangnTracker'
-
 import '@/scss/reset.scss'
 import '@/scss/base.scss'
 
@@ -22,7 +20,6 @@ import {
 const VALID_ROUTE_BASES: ValidRouteBase[] = [
   '',
   'hello',
-  'daangn-tracker',
   'entries',
   'entry',
 ]
@@ -85,11 +82,6 @@ const pageComponents: {
   'hello': () => {
     return (
       <HelloMain />
-    )
-  },
-  'daangn-tracker': () => {
-    return (
-      <DaangnTrackerMain />
     )
   },
   'entries': () => {

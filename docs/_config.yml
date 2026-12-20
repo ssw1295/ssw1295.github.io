@@ -41,11 +41,6 @@ defaults:
     values:
       layout: "page-main"
   - scope:
-      path: "daangn-tracker.md"
-      type: "pages"
-    values:
-      layout: "page-main"
-  - scope:
       path: "entries.md"
       type: "pages"
     values:
