@@ -13,11 +13,11 @@ import {
 const COMPONENT_NAME = 'header'
 
 export default function Header({
-  // routeBase,
+  isForExport,
   isRaining,
   onChangeIsRaining,
 }: {
-  // routeBase: ValidRouteBase
+  isForExport: boolean
   isRaining: boolean
   onChangeIsRaining: (isRaining: boolean) => void
 }) {
@@ -38,40 +38,49 @@ export default function Header({
     }
   }
 
-  return <>
-    <div className={COMPONENT_NAME}>
-      <div
-        className="header-left"
-      >
-        <ThemeToggle />
-        <div>
-          <button
-            onClick={() => onChangeIsRaining(!isRaining)}
-          >{isRaining ? '☂️' : '🌂'}</button>
-        </div>
-      </div>
-      <div
-        className="header-right"
-      >
+  const defaultComponent = <>
+    <div
+      className="header-left"
+    >
+      <ThemeToggle />
+      <div>
         <button
-          onClick={() => handleClickScrollToTarget('profile')}
-        >profile/</button>
-        <button
-          onClick={() => handleClickScrollToTarget('career')}
-        >career/</button>
-        <button
-          onClick={() => handleClickScrollToTarget('work-projects')}
-        >works/</button>
-        <button
-          onClick={() => handleClickScrollToTarget('side-projects')}
-        >sides/</button>
-        <button
-          onClick={() => handleClickScrollToTarget('skills')}
-        >skills/</button>
-        {/* <button
-          onClick={() => handleClickScrollToTarget('contact')}
-        >contact/</button> */}
+          onClick={() => onChangeIsRaining(!isRaining)}
+        >{isRaining ? '☂️' : '🌂'}</button>
       </div>
     </div>
+    <div
+      className="header-right"
+    >
+      <button
+        onClick={() => handleClickScrollToTarget('profile')}
+      >profile/</button>
+      <button
+        onClick={() => handleClickScrollToTarget('career')}
+      >career/</button>
+      <button
+        onClick={() => handleClickScrollToTarget('work-projects')}
+      >works/</button>
+      <button
+        onClick={() => handleClickScrollToTarget('side-projects')}
+      >sides/</button>
+      <button
+        onClick={() => handleClickScrollToTarget('skills')}
+      >skills/</button>
+      {/* <button
+        onClick={() => handleClickScrollToTarget('contact')}
+      >contact/</button> */}
+    </div>
   </>
+
+  const noticeForExportComponent = (
+    <div className="notice-for-export">
+      <div>자세한 내용은 웹 페이지를 참고해주세요!</div>
+      <a href="https://www.seosangwon.com/hello" target="_blank" rel="noopener noreferrer">https://www.seosangwon.com/hello</a>
+    </div>
+  )
+
+  return <div className={COMPONENT_NAME}>
+    {isForExport ? noticeForExportComponent : defaultComponent}
+  </div>
 }

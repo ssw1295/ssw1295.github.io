@@ -1,4 +1,6 @@
 .profile {
+  padding: 0px 64px;
+
   > div {
     display: flex; // 좌우 배치를 위한 flex 추가
     flex-direction: row; // 가로 방향 배치 명시
@@ -13,9 +15,11 @@
     // 오른쪽 면에만 볼더, 길이도 좀 짧게
     // border-right: 0.5px solid var(--secondary-color);
 
-    margin-left: 30px;
+    // margin-left: 30px;
 
-    .info-area {
+    .info-area:nth-child(1) {
+      padding-left: 30px;
+
       // display: flex;
       justify-content: center;
       align-items: center;
@@ -36,7 +40,7 @@
       }
     }
 
-    .info-area {
+    .info-area:nth-child(2) {
       table {
         display: block;
         width: 65%;
@@ -50,10 +54,12 @@
         }
 
         td:nth-child(1) {
+          text-align: right;
           width: 25%;
           color: var(--secondary-color);
         }
         td:nth-child(2) {
+          padding-left: 16px;
           width: 75%;
           color: var(--text-color);
         }
@@ -73,6 +79,11 @@
       text-align: center;
       font-size: 16px;
       width: 90%;
+    }
+
+    .quote-mark {
+      font-size: 40px;
+      color: var(--secondary-color);
     }
   }
 

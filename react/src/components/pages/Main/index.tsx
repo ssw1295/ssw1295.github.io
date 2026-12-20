@@ -30,6 +30,7 @@ export default ({
       <Header
         isRaining={isRaining}
         onChangeIsRaining={setIsRaining}
+        isForExport={isForExport}
       />
       <Content
         isForExport={isForExport}
