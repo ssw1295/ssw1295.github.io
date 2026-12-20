@@ -27,14 +27,24 @@ export default ({
         isRaining={isRaining}
       />
 
-      <Header
-        isRaining={isRaining}
-        onChangeIsRaining={setIsRaining}
-        isForExport={isForExport}
-      />
+      {isForExport ? (
+        <div className="notice-for-export">
+          {/* <div>해당 내용은 웹 페이지에서 발췌한 내용입니다.</div> */}
+          <div>자세한 내용은 아래 링크를 참고해주세요!</div>
+          <a href="https://www.seosangwon.com/hello" target="_blank" rel="noopener noreferrer">https://www.seosangwon.com/hello</a>
+        </div>
+      ) : (
+        <Header
+          isRaining={isRaining}
+          onChangeIsRaining={setIsRaining}
+          isForExport={isForExport}
+        />
+      )}
+
       <Content
         isForExport={isForExport}
       />
+
       <Footer />
     </div>
   </>

@@ -15,4 +15,16 @@
     width: 1200px;
     margin: 0 auto;
   }
+
+  .notice-for-export {
+    margin: 0px auto;
+    font-size: 16px;
+    color: var(--secondary-color);
+    text-align: center;
+    div {
+    }
+    a {
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+  }
 }
