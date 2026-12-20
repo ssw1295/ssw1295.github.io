@@ -43,34 +43,46 @@ const mentionedSkills = _.compact(_.map(SKILLS_WITH_MENTIONED, (value, key) => {
 const COMPONENT_NAME = 'skills'
 
 export default ({
+  isMarqueeOpen = false,
 }: {
+  isMarqueeOpen?: boolean
 }) => {
   return <>
     <div className={COMPONENT_NAME} id={COMPONENT_NAME}>
-      <div
-        className='skills-container'
-        style={{ display: 'flex' }}
-      >
-        <motion.div
-          className='skills-container-inner'
-          style={{ display: 'flex', gap: '1rem' }}
-          animate={{
-            x: ['-50%', 0],
-          }}
-          transition={{
-            duration: 50,
-            repeat: Infinity,
-            ease: "linear"
-          }}
+      {isMarqueeOpen ? (
+        <div
+          className='skills-container skills-container-export'
         >
           {_.map(mentionedSkills, (skill) => (
             <span key={skill}>#{skill}</span>
           ))}
-          {_.map(mentionedSkills, (skill) => (
-            <span key={`${skill}-duplicate`}>#{skill}</span>
-          ))}
-        </motion.div>
-      </div>
+        </div>
+      ) : (
+        <div
+          className='skills-container'
+          style={{ display: 'flex' }}
+        >
+          <motion.div
+            className='skills-container-inner'
+            style={{ display: 'flex', gap: '1rem' }}
+            animate={{
+              x: ['-50%', 0],
+            }}
+            transition={{
+              duration: 50,
+              repeat: Infinity,
+              ease: "linear"
+            }}
+          >
+            {_.map(mentionedSkills, (skill) => (
+              <span key={skill}>#{skill}</span>
+            ))}
+            {_.map(mentionedSkills, (skill) => (
+              <span key={`${skill}-duplicate`}>#{skill}</span>
+            ))}
+          </motion.div>
+        </div>
+      )}
 
       <div
         className='skills-reaction'

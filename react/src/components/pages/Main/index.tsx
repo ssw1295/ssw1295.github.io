@@ -13,12 +13,16 @@ import './index.scss'
 const COMPONENT_NAME = 'main'
 
 export default ({
+  isForExport = false,
 }: {
+  isForExport?: boolean
 }) => {
   const [isRaining, setIsRaining] = useState(false)
 
   return <>
-    <div className={COMPONENT_NAME}>
+    <div
+      className={COMPONENT_NAME}
+    >
       <Rain
         isRaining={isRaining}
       />
@@ -27,7 +31,9 @@ export default ({
         isRaining={isRaining}
         onChangeIsRaining={setIsRaining}
       />
-      <Content />
+      <Content
+        isForExport={isForExport}
+      />
       <Footer />
     </div>
   </>

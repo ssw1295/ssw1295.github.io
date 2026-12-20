@@ -2,6 +2,10 @@
   position: relative;
   overflow: hidden;
 
+  &:has(.skills-container-export) {
+    overflow: visible;
+  }
+
   .skills-container {
     font-size: 20px;
     line-height: 60px;
@@ -11,6 +15,14 @@
     flex-wrap: nowrap;
     gap: 1rem;
     white-space: nowrap;
+
+    &.skills-container-export {
+      flex-wrap: wrap;
+      white-space: normal;
+      line-height: 1.8;
+      justify-content: center;
+      align-items: center;
+    }
 
     &::before,
     &::after {
@@ -35,5 +47,6 @@
   .skills-reaction {
     font-size: 42px;
     text-align: center;
+    margin: 16px 0px;
   }
 }

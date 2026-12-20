@@ -12,7 +12,9 @@ import './index.scss'
 const COMPONENT_NAME = 'content'
 
 export default ({
+  isForExport = false,
 }: {
+  isForExport?: boolean
 }) => {
   return <>
     <div className={COMPONENT_NAME}>
@@ -23,13 +25,19 @@ export default ({
         <Career />
       </SectionWrapper>
       <SectionWrapper title="Work Projects">
-        <WorkProjects />
+        <WorkProjects
+          isAccordionOpen={isForExport}
+        />
       </SectionWrapper>
       <SectionWrapper title="Side Projects">
-        <SideProjects />
+        <SideProjects
+          isAccordionOpen={isForExport}
+        />
       </SectionWrapper>
       <SectionWrapper title="Skills">
-        <Skills />
+        <Skills
+          isMarqueeOpen={isForExport}
+        />
       </SectionWrapper>
       {/* <SectionWrapper title="Contact">
         <Contact />

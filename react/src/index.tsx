@@ -22,6 +22,7 @@ const VALID_ROUTE_BASES: ValidRouteBase[] = [
   'hello',
   'entries',
   'entry',
+  'export',
 ]
 
 // 초기 테마 설정
@@ -107,6 +108,17 @@ const pageComponents: {
       <Entry
         content={entryContentEl}
         post={entryPost}
+      />
+    )
+  },
+  'export': () => {
+    {/*
+      익스포트 모드에선 배경을 pdf 기본 배경색과 동일하게 할 것임
+    */}
+    document.body.style.backgroundColor = 'white'
+    return (
+      <HelloMain
+        isForExport={true}
       />
     )
   },

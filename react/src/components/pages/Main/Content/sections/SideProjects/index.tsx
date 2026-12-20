@@ -79,7 +79,9 @@ const PROJECT_LIST: {
 _.reverse(PROJECT_LIST)
 
 export default ({
+  isAccordionOpen = false,
 }: {
+  isAccordionOpen?: boolean
 }) => {
   // 각 프로젝트 요소별 표시할 이미지 인덱스
   const [
@@ -120,7 +122,11 @@ export default ({
   const [
     selectedProjectIndexes,
     setSelectedProjectIndexes,
-  ] = useState<number[]>([])
+  ] = useState<number[]>(
+    isAccordionOpen
+      ? _.map(PROJECT_LIST, (project, projectIndex) => projectIndex)
+      : []
+    )
 
   // useEffect(() => {
   //   setSelectedProjectIndexes(_.map(PROJECT_LIST, (project, projectIndex) => {
