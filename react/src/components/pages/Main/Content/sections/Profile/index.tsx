@@ -8,6 +8,13 @@ const COMPONENT_NAME = 'profile'
 export default ({
 }: {
 }) => {
+  const getFullAge = () => {
+    const birthDate = new Date('1995-09-27')
+    const today = new Date()
+    const age = today.getFullYear() - birthDate.getFullYear()
+    return age
+  }
+
   return <>
     <div className={COMPONENT_NAME} id={COMPONENT_NAME}>
       {/* 프로필 */}
@@ -34,6 +41,10 @@ export default ({
                   <td>서상원</td>
                 </tr>
                 <tr>
+                  <td>생년월일:</td>
+                  <td>1995.09.27 {`(${getFullAge()}세)`}</td>
+                </tr>
+                <tr>
                   <td>학력:</td>
                   <td>국립공주대학교 전자공학</td>
                 </tr>
@@ -57,10 +68,10 @@ export default ({
                   <td>이메일:</td>
                   <td><a href="mailto:seosw1295@gmail.com">seosw1295@gmail.com</a></td>
                 </tr>
-                <tr>
+                {/* <tr>
                   <td>GitHub:</td>
                   <td><a href="https://github.com/ssw1295" target="_blank" rel="noopener noreferrer">@ssw1295</a></td>
-                </tr>
+                </tr> */}
               </tbody>
             </table>
           </div>
