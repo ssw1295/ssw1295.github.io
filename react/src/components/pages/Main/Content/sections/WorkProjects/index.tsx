@@ -135,7 +135,7 @@ const PROJECT_LIST: {
 }[] = [
   {
     title: 'XELF 에디터',
-    period: '2024.01 - 2024.03',
+    period: '2021.04 - 2021.08',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       웹으로 파워포인트처럼 콘텐츠를 만들고,
       사람들끼리 공유할 수 있는 에디터 툴입니다.
@@ -155,7 +155,7 @@ const PROJECT_LIST: {
   },
   {
     title: '유클래스 웹',
-    period: '2024.01 - 2024.03',
+    period: '2021.08 - 2022.02',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       셀프 에디터를 리뉴얼 했으며,
       개념을 좀 더 확장하여 개인, 그리고 기관 관점에서
@@ -175,7 +175,7 @@ const PROJECT_LIST: {
   },
   {
     title: '라포라포 스퀘어',
-    period: '2024.01 - 2024.03',
+    period: '2022.02 - 2022.08',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       학생들끼리 온라인으로 참여하여
       함께 특정 주제에 대하여 자유롭게 토론할 수 있는
@@ -197,29 +197,8 @@ const PROJECT_LIST: {
     ],
   },
   {
-    title: '라포라포 지피티 고도화',
-    period: '2024.01 - 2024.03',
-    description: (<div style={{ whiteSpace: 'pre-line' }}>{`
-      기존 선생님이 직접 문제를 만들던 방식에 더하여,
-      정규화된 형식의 문제를 생성하는 챗봇을 개발하여
-      AI 기반의 문제를 생성할 수 있도록 하였습니다.
-
-      초, 중, 고의 각종 기출 문제 데이터 등으로 파인튜닝 했고,
-      gpt thread를 사용자별로 구분할 수 있게 하여
-      대화 컨텍스트를 유지할 수 있도록 했습니다.
-
-      전용 gpt 서버 개발 및 api 운영 전담하였습니다.
-    `}</div>),
-    skills: ['express', 'openai', 'webpack', 'typescript'],
-    images: [
-      rapoGpt1,
-      rapoGpt2,
-      rapoGpt3,
-    ],
-  },
-  {
     title: '한양대학교 마음챙김 앱',
-    period: '2024.01 - 2024.03',
+    period: '2023.01 - 2023.06',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       국군장병을 대상으로 하는 한양 대학교의
       마음챙김 앱은 그들을 위해 여러
@@ -245,7 +224,7 @@ const PROJECT_LIST: {
   },
   {
     title: '동아그룹 두클래스 캔버스',
-    period: '2024.01 - 2024.03',
+    period: '2023.06 - 2023.12',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       동아그룹에서 자사의 유클래스 웹 서비스와 유사한 방식의 서비스인
       두클래스 캔버스 서비스를 오픈하였습니다.
@@ -271,7 +250,7 @@ const PROJECT_LIST: {
   },
   {
     title: '한라그룹 스타티움 웹',
-    period: '2024.01 - 2024.03',
+    period: '2024.01 - 2024.07',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       한라그룹에서 자사 셀프 에디터를 활용한 콘텐츠들을 활용하여
       사내 교육용으로 신입들에게 제공해주는 웹 서비스인
@@ -299,8 +278,29 @@ const PROJECT_LIST: {
     ],
   },
   {
+    title: '라포라포 AI 고도화',
+    period: '2024.08 - 2025.01',
+    description: (<div style={{ whiteSpace: 'pre-line' }}>{`
+      기존 선생님이 직접 문제를 만들던 방식에 더하여,
+      정규화된 형식의 문제를 생성하는 챗봇을 개발하여
+      AI 기반의 문제를 생성할 수 있도록 하였습니다.
+
+      초, 중, 고의 각종 기출 문제 데이터 등으로 파인튜닝 했고,
+      gpt thread를 사용자별로 구분할 수 있게 하여
+      대화 컨텍스트를 유지할 수 있도록 했습니다.
+
+      전용 gpt 서버 개발 및 api 운영 전담하였습니다.
+    `}</div>),
+    skills: ['express', 'openai', 'webpack', 'typescript'],
+    images: [
+      rapoGpt1,
+      rapoGpt2,
+      rapoGpt3,
+    ],
+  },
+  {
     title: '라포라포 게임',
-    period: '2024.01 - 2024.03',
+    period: '2022.06 - 2026.06',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       온라인으로 참여하여
       선생님이 직접 만든 문제들을
@@ -343,7 +343,7 @@ const PROJECT_LIST: {
   },
   {
     title: '라포라포 스타티움',
-    period: '2025.09 - 2026.01',
+    period: '2026.02 - 2026.06',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       자사 창업 교육 플랫폼에서 제공하는 콘텐츠인
       '모의 투자 게임' 입니다.

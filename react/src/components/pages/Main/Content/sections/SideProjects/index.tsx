@@ -47,7 +47,7 @@ const PROJECT_LIST: {
 }[] = [
   {
     title: '각종 크롤러, 매크로 프로그램',
-    period: '2024.01 - 2024.03',
+    period: '2025.11 - 2026.05',
     description: (<div style={{ whiteSpace: 'pre-line' }}>{`
       페이스북 광고 라이브러리의 각종 필터값을 적용하여
       검색 및 결과 리소스들을 일괄 다운로드 해주는 크롤러,
